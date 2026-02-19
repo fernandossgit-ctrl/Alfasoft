@@ -1,0 +1,25 @@
+<?php
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Conta extends Model
+{
+    use HasFactory;
+
+    protected $table = 'contas';
+
+    protected $fillable = [
+        'numero_conta',
+        'saldo',
+    ];
+
+
+    protected $casts = [
+        'saldo' => 'double',
+        'numero_conta' => 'integer'
+    ];
+
+    public $timestamps = false;
+}
